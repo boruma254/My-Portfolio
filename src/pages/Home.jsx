@@ -180,7 +180,7 @@ const Home = () => {
         ) : null}
       </AnimatePresence>
 
-      <div className="relative overflow-hidden">
+      <div className="relative overflow-hidden pt-24 sm:pt-28">
         <div className="pointer-events-none absolute inset-x-0 top-0 h-[32rem] bg-[radial-gradient(circle,_rgba(37,99,235,0.16),_transparent_60%)]" />
         <Navbar />
 
@@ -707,7 +707,7 @@ const Home = () => {
                   </div>
                   <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
                     <FiMail className="text-cyan-600" />{" "}
-                    <span>alex@studio.com</span>
+                    <span>borumabrian435@gmail.com</span>
                   </div>
                   <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
                     <FiMapPin className="text-cyan-600" />{" "}

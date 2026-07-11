@@ -32,7 +32,7 @@ const Navbar = () => {
   }, [darkMode]);
 
   return (
-    <header className="sticky top-0 z-50 px-4 pt-4 sm:px-6 lg:px-8">
+    <header className="fixed inset-x-0 top-0 z-[60] px-4 pt-4 sm:px-6 lg:px-8">
       <div
         className={`mx-auto flex max-w-7xl items-center justify-between rounded-full border border-slate-200/80 bg-white/90 px-4 py-3 shadow-[0_10px_40px_rgba(15,23,42,0.12)] backdrop-blur-xl transition-all duration-300 dark:border-slate-700/80 dark:bg-slate-900/90 ${scrolled ? "max-w-6xl shadow-[0_15px_50px_rgba(2,6,23,0.2)]" : "max-w-7xl"}`}
       >
@@ -40,7 +40,7 @@ const Navbar = () => {
           href="#home"
           className="text-lg font-semibold tracking-[0.3em] text-slate-900 dark:text-white"
         >
-          ALEX.
+          BORUMA BRIAN
         </a>
         <nav className="hidden items-center gap-7 text-sm font-medium text-slate-600 md:flex dark:text-slate-300">
           {navItems.map((item) => (
