@@ -86,8 +86,8 @@ export const projectsData = [
     technologies: ["React", "Node", "MySQL"],
     image:
       "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/boruma254",
+    demo: "#contact",
   },
   {
     title: "AI Math Trainer",
@@ -97,8 +97,8 @@ export const projectsData = [
     technologies: ["React", "Python", "Tailwind"],
     image:
       "https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/boruma254",
+    demo: "#contact",
   },
   {
     title: "Fast Loan App",
@@ -108,8 +108,8 @@ export const projectsData = [
     technologies: ["React", "Express", "PostgreSQL"],
     image:
       "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=900&q=80",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/boruma254",
+    demo: "#contact",
   },
   {
     title: "Restaurant Website",
@@ -119,8 +119,8 @@ export const projectsData = [
     technologies: ["React", "Tailwind", "Vite"],
     image:
       "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/boruma254",
+    demo: "#contact",
   },
   {
     title: "Digital Forensics Research",
@@ -130,8 +130,8 @@ export const projectsData = [
     technologies: ["Python", "SQL", "UI Design"],
     image:
       "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80",
-    github: "#",
-    demo: "#",
+    github: "https://github.com/boruma254",
+    demo: "#contact",
   },
 ];
 
@@ -140,19 +140,19 @@ export const certificatesData = [
     title: "Full Stack Web Development",
     issuer: "Self Directed",
     date: "2024",
-    link: "#",
+    link: "#contact",
   },
   {
     title: "UI/UX Design Foundations",
     issuer: "Google",
     date: "2023",
-    link: "#",
+    link: "#contact",
   },
   {
     title: "Modern JavaScript Practices",
     issuer: "Udemy",
     date: "2022",
-    link: "#",
+    link: "#contact",
   },
 ];
 

@@ -1,10 +1,4 @@
-import {
-  FiArrowUp,
-  FiGithub,
-  FiLinkedin,
-  FiMail,
-  FiTwitter,
-} from "react-icons/fi";
+import { FiArrowUp, FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 
 const Footer = () => {
   const scrollToTop = () => window.scrollTo({ top: 0, behavior: "smooth" });
@@ -33,10 +27,29 @@ const Footer = () => {
           </a>
         </div>
         <div className="flex gap-3">
-          {[FiGithub, FiLinkedin, FiTwitter, FiMail].map((Icon, index) => (
+          {[
+            {
+              Icon: FiGithub,
+              href: "https://github.com/boruma254",
+              label: "GitHub",
+            },
+            {
+              Icon: FiLinkedin,
+              href: "https://www.linkedin.com/in/brian-boruma-064454262/",
+              label: "LinkedIn",
+            },
+            {
+              Icon: FiMail,
+              href: "mailto:borumabrian435@gmail.com",
+              label: "Email",
+            },
+          ].map(({ Icon, href, label }) => (
             <a
-              key={index}
-              href="#"
+              key={label}
+              href={href}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel={href.startsWith("http") ? "noreferrer" : undefined}
+              aria-label={label}
               className="rounded-full border border-slate-800 p-3 text-slate-300 transition hover:-translate-y-1 hover:border-cyan-400 hover:text-cyan-400"
             >
               <Icon />

@@ -37,6 +37,12 @@ const filters = [
   "Education",
 ];
 
+const contactLinks = {
+  github: "https://github.com/boruma254",
+  linkedin: "https://www.linkedin.com/in/brian-boruma-064454262/",
+  email: "mailto:borumabrian435@gmail.com",
+};
+
 const Home = () => {
   const [loading, setLoading] = useState(true);
   const [activeFilter, setActiveFilter] = useState("All");
@@ -89,6 +95,10 @@ const Home = () => {
   const handleSubmit = (event) => {
     event.preventDefault();
     if (!formState.name || !formState.email || !formState.message) return;
+    const subject =
+      formState.subject || `Portfolio enquiry from ${formState.name}`;
+    const body = `Name: ${formState.name}\nEmail: ${formState.email}\n\n${formState.message}`;
+    window.location.href = `${contactLinks.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setSubmitted(true);
     setFormState({ name: "", email: "", subject: "", message: "" });
   };
@@ -231,19 +241,23 @@ const Home = () => {
               </div>
               <div className="mt-8 flex flex-wrap items-center gap-3 text-slate-600 dark:text-slate-300">
                 <a
-                  href="#"
+                  href={contactLinks.github}
+                  target="_blank"
+                  rel="noreferrer"
                   className="rounded-full border border-slate-200 bg-white/80 p-3 shadow-sm transition hover:-translate-y-1 hover:border-cyan-500"
                 >
                   <FiGithub />
                 </a>
                 <a
-                  href="#"
+                  href={contactLinks.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
                   className="rounded-full border border-slate-200 bg-white/80 p-3 shadow-sm transition hover:-translate-y-1 hover:border-cyan-500"
                 >
                   <FiLinkedin />
                 </a>
                 <a
-                  href="#"
+                  href={contactLinks.email}
                   className="rounded-full border border-slate-200 bg-white/80 p-3 shadow-sm transition hover:-translate-y-1 hover:border-cyan-500"
                 >
                   <FiMail />
@@ -274,11 +288,7 @@ const Home = () => {
             >
               <div className="absolute inset-0 -translate-y-6 rounded-[2.5rem] bg-gradient-to-br from-blue-600/20 via-violet-500/20 to-cyan-400/20 blur-3xl" />
               <div className="relative overflow-hidden rounded-[2.5rem] border border-white/70 bg-white/70 p-4 shadow-[0_40px_120px_rgba(15,23,42,0.14)] backdrop-blur-xl dark:border-slate-800 dark:bg-slate-900/70">
-                <img
-                  src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
-                  alt="Portrait of Brian Boruma"
-                  className="h-[560px] w-full rounded-[2rem] object-cover"
-                />
+                <img src="/profile-transparent.png" alt="Brian Boruma" />
                 <div className="absolute bottom-8 left-8 rounded-2xl border border-white/70 bg-white/80 px-4 py-3 shadow-lg backdrop-blur dark:border-slate-700 dark:bg-slate-900/70">
                   <p className="text-sm font-semibold text-slate-900 dark:text-white">
                     Open to freelance and collaborative projects
@@ -532,6 +542,8 @@ const Home = () => {
                     <div className="mt-7 flex gap-3">
                       <a
                         href={project.github}
+                        target="_blank"
+                        rel="noreferrer"
                         className="rounded-full border border-slate-200 px-4 py-2 text-sm font-medium text-slate-700 transition hover:border-cyan-500 hover:text-cyan-600 dark:border-slate-700 dark:text-slate-200"
                       >
                         GitHub
@@ -679,10 +691,10 @@ const Home = () => {
                     {post.date}
                   </p>
                   <a
-                    href="#"
+                    href="#contact"
                     className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-cyan-600"
                   >
-                    Read more <FiArrowRight />
+                    Discuss a project <FiArrowRight />
                   </a>
                 </motion.article>
               ))}
@@ -703,15 +715,29 @@ const Home = () => {
                 <div className="mt-8 space-y-4">
                   <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
                     <FiPhone className="text-cyan-600" />{" "}
-                    <span>+44 20 5555 0198</span>
+                    <a href="tel:+254115175644" className="hover:text-cyan-600">
+                      +254115175644
+                    </a>
                   </div>
                   <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
                     <FiMail className="text-cyan-600" />{" "}
-                    <span>borumabrian435@gmail.com</span>
+                    <a
+                      href={contactLinks.email}
+                      className="break-all hover:text-cyan-600"
+                    >
+                      borumabrian435@gmail.com
+                    </a>
                   </div>
                   <div className="flex items-center gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
                     <FiMapPin className="text-cyan-600" />{" "}
-                    <span>Nairobi, Kenya</span>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Nairobi%2C%20Kenya"
+                      target="_blank"
+                      rel="noreferrer"
+                      className="hover:text-cyan-600"
+                    >
+                      Nairobi, Kenya
+                    </a>
                   </div>
                 </div>
               </div>
@@ -766,7 +792,7 @@ const Home = () => {
                     Send Message <FiArrowRight />
                   </button>
                   <a
-                    href="#"
+                    href={contactLinks.email}
                     className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-600"
                   >
                     Download Resume <FiDownload />
